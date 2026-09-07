@@ -1,0 +1,223 @@
+{
+  "personalInfo": {
+    "name": "Sakthi Harish C S",
+    "dateOfBirth": "21/06/2001",
+    "gender": "Male",
+    "nationality": "Indian",
+    "languages": [
+      { "language": "Tamil", "proficiency": "Mother tongue" },
+      { "language": "English", "proficiency": "Fluent" },
+      { "language": "Malayalam", "proficiency": "Can understand spoken language" }
+    ],
+    "maritalStatus": "Unmarried",
+    "address": {
+      "street": "39 B Vellalar Middle Street",
+      "area": "Ozhuginasery",
+      "city": "Nagercoil",
+      "district": "Kanyakumari",
+      "state": "Tamil Nadu",
+      "pincode": "629001"
+    }
+  },
+  "contactDetails": {
+    "phone": "9487769400",
+    "email": "01sakthiharish@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/sakthi-harish-c-s"
+  },
+  "education": [
+    { "level": "SSLC", "school": "SMRV Matriculation School", "location": "Vadasery, Nagercoil, Kanyakumari", "score": "93.88%", "year": "2016-2017" },
+    { "level": "12th (HSC)", "school": "SLB Government Higher Secondary School", "location": "Nagercoil, Kanyakumari", "score": "63.33%", "year": "2018-2019" },
+    { "level": "B.E. Mechanical Engineering", "institution": "Amrita College of Institution and Technology", "location": "Erachakulum, Kanyakumari", "score": "CGPA 8.17", "year": "2019-2023" }
+  ],
+  "workExperience": [
+    { "company": "Avasoft", "role": "AI & ML Engineer (Intern)", "duration": { "from": "18/12/2023", "to": "18/06/2024" }, "type": "Internship", "description": "Shortlisted for AI & ML Engineer role. Worked on the Shortlist Application (AI project). Presented the application at the company's AI Summit event along with the team." },
+    { "company": "Avasoft", "role": "AI & ML Engineer", "duration": { "from": "18/06/2024", "to": "22/01/2026" }, "type": "Full-time", "description": "Converted from intern to full-time employee. Continued working on AI & ML projects." },
+    { "company": "zeb", "role": "AI & ML Engineer", "duration": { "from": "22/01/2026", "to": "Present" }, "type": "Full-time", "description": "Transferred to zeb (parent company of Avasoft). Currently working here." }
+  ],
+  "academicProjects": [
+    { "title": "Ball Milling Prototype Model", "year": "3rd Year (Mini Project)", "description": "Built a ball milling prototype model. Ball milling is a grinding technique that uses a rotating cylindrical chamber filled with steel or ceramic balls to crush, grind, and mix materials into fine powders or nanoparticles." },
+    { "title": "Composite Material for Bone Fracture Plate Fitting", "year": "Final Year (Main Project)", "description": "Developed a composite material designed for plate fitting in fractured bone scenarios. The project focused on creating a biocompatible composite that can serve as an alternative to traditional metallic bone plates, offering better compatibility with human bone tissue, reduced stress shielding, and improved healing outcomes for fracture patients." }
+  ],
+  "achievements": [
+    { "title": "AI Summit Presentation", "description": "Presented the Shortlist Application at Avasoft's AI Summit event along with the team during the internship period.", "period": "Internship (Dec 2023 - Jun 2024)" },
+    { "title": "Intern to Full-Time Conversion", "description": "Converted from intern to full-time AI & ML Engineer at Avasoft based on performance.", "date": "18/06/2024" },
+    { "title": "Transfer to Parent Company (zeb)", "description": "Transferred from Avasoft to zeb (parent company) as AI & ML Engineer, recognizing contribution and growth.", "date": "22/01/2026" }
+  ],
+  "preEmploymentLearning": { "course": "Python", "source": "YouTube (Self-taught)", "period": "After college completion, before joining Avasoft" },
+  "family": {
+    "mother": { "name": "S P Siva Kumari", "occupation": "House wife" },
+    "father": { "name": "P Chandran", "occupation": "Not working", "reason": "Medical condition" },
+    "brother": { "education": "Engineering in Computer Science (Completed)", "currentStatus": "Internship in Digital Marketing" }
+  },
+  "professionalProjects": [
+    {
+      "name": "Shortlist",
+      "businessContext": "An AI-architected unified communication and productivity platform that consolidates Microsoft Teams and Microsoft Outlook functionalities into a single intelligent application — with AI-powered message prioritization, smart work-item management, and contextual workflow automation.",
+      "contribution": "Full-stack ownership across the entire application.",
+      "technologies": [
+        { "name": "Microsoft Graph API", "description": "Unified REST API gateway for accessing data across Microsoft 365 services. Integrated deeply to pull emails, calendar events, contacts, presence status, chat messages, channel data, and files — enabling a seamless unified experience across Teams and Outlook within one application." },
+        { "name": "Microsoft Teams SDK & Functionalities", "description": "Replicated the complete Microsoft Teams experience including real-time messaging, channel management, meeting scheduling, presence indicators, notification handling, file sharing within channels, and team membership management." },
+        { "name": "Microsoft Outlook SDK & Functionalities", "description": "Integrated the full Outlook experience — email composition and threading, calendar management, contact synchronization, folder organization, rules and filters, attachment handling, and rich-text email rendering." },
+        { "name": "AI-Powered Prioritization Engine", "description": "Designed an intelligent prioritization system that leverages AI to rank and surface the most important messages, emails, and work items based on user behavior patterns, sender importance, content urgency, and contextual relevance." },
+        { "name": "Unified Communication Architecture", "description": "Built the architectural layer that merges two fundamentally different communication paradigms (real-time chat vs. asynchronous email) into a coherent, unified experience with consistent UX patterns." }
+      ]
+    },
+    {
+      "name": "CloudGen",
+      "businessContext": "An enterprise-grade cloud infrastructure management platform that enables users to define, design, and deploy complete cloud architectures — all from a single interface. Users can visually design infrastructure, generate production-ready Infrastructure as Code, deploy with a single click, manage CI/CD pipelines, and get AI-assisted debugging — across both AWS and Azure.",
+      "contribution": "Core backend engineer. Delivered 80+ APIs independently and ahead of schedule. First to complete milestones. Mentored and unblocked team members across modules.",
+      "technologies": [
+        { "name": "GitHub Integration", "description": "Full replication of GitHub's collaboration workflows: repository creation/cloning, branch management, commit history, pull request lifecycle, webhook configuration, GitHub Actions status tracking, issue linking, and repository settings management." },
+        { "name": "GitLab Integration", "description": "Complete GitLab functionality mirrored: project management, merge request workflows, CI/CD pipeline visibility, GitLab Runner status, protected branches, deployment environments, and container registry access." },
+        { "name": "Azure DevOps Integration", "description": "Replicated Azure DevOps repositories functionality: repo management, pull request workflows with Azure-specific reviewers and policies, branch policies, build pipeline triggers, release management integration, and work item linking." },
+        { "name": "Bitbucket Integration", "description": "Full Bitbucket Cloud and Server integration: repository operations, pull request management, Bitbucket Pipelines monitoring, branch permissions, deployment tracking, and workspace management." },
+        { "name": "SCM Unified Abstraction Layer", "description": "Designed an abstraction layer that normalizes the differences between all 4 SCM platforms (GitHub, GitLab, Azure DevOps, Bitbucket) into a consistent API surface despite different terminology, auth models, and API structures." },
+        { "name": "HashiCorp Terraform", "description": "Infrastructure as Code engine for generating, validating, and deploying cloud architectures. Integrated with Terraform Registry to import official AWS and Azure provider modules. Users design architecture visually, and CloudGen generates production-ready .tf files." },
+        { "name": "Terraform Modularization", "description": "Implemented Terraform module import system pulling official and verified modules from the HashiCorp Registry for AWS services (VPC, EC2, EKS, RDS, S3, Lambda, etc.) and Azure services (VNet, VMs, AKS, SQL Database, Storage Accounts, etc.)." },
+        { "name": "AWS Cloud Services Integration", "description": "Deep integration with AWS for cost estimation (Pricing API, Cost Explorer), resource provisioning, service catalog browsing, and infrastructure deployment covering compute, storage, database, networking, and container services." },
+        { "name": "Azure Cloud Services Integration", "description": "Equivalent Azure integration for cost estimation (Retail Prices API, Cost Management), resource management, and deployment covering compute, storage, database, networking, and container services." },
+        { "name": "Cost Estimation Engine", "description": "Built automated cost estimation calculating projected monthly/annual costs for any designed architecture before deployment using real-time, region-specific cost projections from AWS and Azure pricing APIs." },
+        { "name": "Threshold-Based Cost Automation", "description": "Implemented automated alerting and budget enforcement: users set cost thresholds per project/environment, triggering notifications, auto-scaling adjustments, or resource shutdowns when spend approaches limits." },
+        { "name": "CI/CD Pipeline Automation", "description": "Users configure, deploy, and monitor CI/CD pipelines directly from CloudGen with pipeline definition, trigger configuration, environment promotion, and real-time execution monitoring integrated with native CI/CD systems." },
+        { "name": "RSS Feed Integration", "description": "Aggregates cloud provider status feeds, release announcements, and service update notifications from AWS and Azure into a unified news dashboard." },
+        { "name": "Downtime & Incident News", "description": "Real-time integration with AWS Health Dashboard and Azure Service Health to surface ongoing incidents, scheduled maintenance, and regional outages." },
+        { "name": "AI-Assisted Debugging", "description": "Intelligent troubleshooting assistant that helps users diagnose infrastructure issues — analyzing Terraform plan errors, deployment failures, resource conflicts, and permission issues with contextual AI recommendations." },
+        { "name": "RAG (Retrieval Augmented Generation)", "description": "Built a RAG pipeline grounding the AI assistant's responses in CloudGen's documentation, Terraform module docs, and cloud provider best practices using vector embeddings and semantic search." },
+        { "name": "RESTful API Design (80+ APIs)", "description": "Designed and delivered over 80 production-quality REST APIs following OpenAPI specification, proper HTTP semantics, pagination, filtering, error handling, and consistent response schemas." }
+      ]
+    },
+    {
+      "name": "ArborWorks",
+      "businessContext": "An intelligent end-to-end automation platform for the arboriculture industry. The system autonomously discovers tree removal and deforestation tenders from government and council websites, extracts all tender documentation and requirements, performs compliance analysis, auto-drafts submission documents, and delivers completed packages to the team via Microsoft Teams notifications.",
+      "contribution": "Sole developer of the complete automation pipeline — from web discovery to document delivery.",
+      "technologies": [
+        { "name": "Playwright", "description": "Modern browser automation framework by Microsoft. Wrote scripts for navigating complex, JavaScript-heavy government tender portals — handling dynamic content loading, authentication flows, CAPTCHA bypass strategies, pagination, file downloads, and multi-step form interactions." },
+        { "name": "UiPath (RPA Coordination)", "description": "Collaborated with the RPA team on UiPath workflows for UI-based automation tasks requiring desktop application interaction. Defined integration boundaries between Playwright (web) and UiPath (desktop), designed handoff mechanisms." },
+        { "name": "Web Scraping Architecture", "description": "Designed the scraping pipeline: URL discovery → page navigation → content extraction → document download → data normalization → storage. Handled anti-bot measures, rate limiting, session management, and graceful failure recovery." },
+        { "name": "Document Generation & Analysis", "description": "Automated the drafting of tender response documents by analyzing tender requirements against ArborWorks' service capabilities, certifications, and past project data — producing compliant, well-structured submissions." },
+        { "name": "Microsoft Teams Webhooks", "description": "Real-time notification delivery to the ArborWorks team via Teams Incoming Webhooks — with rich adaptive cards showing tender summaries, deadlines, document links, and action buttons." },
+        { "name": "Data Extraction & NLP", "description": "Parsed unstructured tender documents (PDFs, DOCXs, HTML pages) to extract structured data: deadlines, scope requirements, compliance criteria, submission formats, and evaluation criteria." }
+      ]
+    },
+    {
+      "name": "Asami",
+      "businessContext": "AI assistant platform — delivered key technical POC features in a focused 3-4 week sprint.",
+      "contribution": "Rapid POC delivery of agent infrastructure components.",
+      "technologies": [
+        { "name": "MCP (Model Context Protocol)", "description": "Implemented MCP server integration enabling the AI assistant to invoke structured tools — following the protocol's request/response lifecycle with proper tool schemas, argument validation, and result handling." },
+        { "name": "Google Search Integration", "description": "Integrated Google Custom Search API for the AI assistant's web search capability — handling query construction, result parsing, snippet extraction, and relevance ranking." },
+        { "name": "DuckDuckGo Search Integration", "description": "Built DuckDuckGo Instant Answer API integration as a privacy-focused search alternative — parsing structured answers, related topics, and web results." },
+        { "name": "Brave Search Integration", "description": "Integrated Brave Search API for independent, privacy-respecting web results leveraging Brave's own index for diverse search perspectives." },
+        { "name": "Bing Search Integration", "description": "Microsoft Bing Web Search API integration for comprehensive web coverage — handling market-specific results, freshness filtering, and safe search configurations." },
+        { "name": "Multi-Engine Search Architecture", "description": "Designed the abstraction layer that orchestrates queries across all 4 search engines, deduplicates results, ranks by relevance and freshness, and presents unified search output to the AI." }
+      ]
+    },
+    {
+      "name": "Vitality Medicals",
+      "businessContext": "Automated generation of comprehensive medical chronology reports for chronic patients — processing monthly health condition data into structured, clinician-ready reports that track disease progression, treatment responses, and health trajectory over time.",
+      "contribution": "Designed the core technical architecture using a novel DSA-based approach. Received direct appreciation from leadership (Naga). Presented the full technical walkthrough to the client in a live call.",
+      "technologies": [
+        { "name": "DSA-Based Architecture", "description": "Applied algorithmic design principles to solve the medical report assembly challenge. Designed an efficient document construction pipeline using appropriate data structures (trees for hierarchical report sections, graphs for condition relationships, sorted structures for chronological ordering) that significantly outperformed naive approaches." },
+        { "name": "Medical Document Generation Pipeline", "description": "Built the automated pipeline that ingests raw monthly health records, normalizes data formats, identifies patterns and progressions, and assembles structured chronology reports following medical documentation standards." },
+        { "name": "Chronological Data Processing", "description": "Designed algorithms for temporal analysis of patient data — detecting trends, anomalies, medication response patterns, and condition progression across time-series health records." },
+        { "name": "Client-Facing Technical Presentation", "description": "Led the live technical walkthrough with the client — explaining the architecture, data flow, algorithm choices, and system capabilities to non-technical stakeholders." }
+      ]
+    },
+    {
+      "name": "Precisely",
+      "businessContext": "AI agent platform for enterprise data integrity solutions — building intelligent agents for automated data management, quality assurance, and processing workflows.",
+      "contribution": "Multi-phase involvement — from zero-framework agent POC to production batch processing infrastructure. Provided complete architectural knowledge transfer to the team.",
+      "technologies": [
+        { "name": "AI Agent Development (Framework-less / From Scratch)", "description": "Built a fully functional AI agent without relying on any agent framework — using raw LLM API calls, custom tool-calling loop implementation, MCP integration, conversation memory management, and structured output parsing. Demonstrated deep understanding of agent internals: tool dispatch, thought-action-observation loops, context window management, and error recovery." },
+        { "name": "Pydantic AI Framework", "description": "Worked with Pydantic AI — a type-safe, Python-native framework for building AI agents. Leveraged Pydantic's validation models for structured agent inputs/outputs, dependency injection for tool configuration, and streaming support for real-time responses." },
+        { "name": "MCP (Model Context Protocol)", "description": "Integrated MCP servers and clients within the agent architecture — exposing enterprise tools (database queries, API calls, file operations) as standardized MCP tools that any LLM can invoke." },
+        { "name": "CSA (Client-Side Agent)", "description": "Initial development on the Client-Side Agent — handling client-facing agent interactions, request routing, and response formatting." },
+        { "name": "Temporal (Workflow Orchestration)", "description": "Full ownership of Temporal integration for durable, fault-tolerant batch processing. Implemented workflow definitions, activity functions, retry policies (exponential backoff with jitter), signal/query handling, child workflows, and workflow versioning." },
+        { "name": "Apache Kafka (Event Streaming)", "description": "Partial involvement in Kafka integration for event-driven batch coordination — producer/consumer patterns, topic partitioning for parallel processing, consumer groups for load distribution, and message ordering guarantees." },
+        { "name": "Factory Method Pattern", "description": "Implemented Factory Method creational design pattern for dynamic agent/tool instantiation — enabling the system to create appropriate agent configurations based on runtime parameters without coupling to concrete implementations." },
+        { "name": "Python Service Kit Architecture", "description": "Structured the codebase into discrete, independently testable service classes with clear interfaces, dependency injection, and separation of concerns between business logic, data access, and external integrations." },
+        { "name": "Design Patterns & Architecture", "description": "Applied multiple software design patterns: Strategy pattern for interchangeable processing algorithms, Repository pattern for data access abstraction, and Builder pattern for complex object construction." }
+      ]
+    },
+    {
+      "name": "Fortra (GoAnywhere)",
+      "status": "Current Project",
+      "businessContext": "Enterprise Managed File Transfer (MFT) platform used by organizations worldwide for secure, automated file transfer workflows. Building the 'Create with AI' feature — an AI agent that converts natural language instructions into fully validated GoAnywhere workflow projects via the Fortra REST API.",
+      "contribution": "Technical owner and sole developer of the Workflow Creation Agent (WCA) — the primary and most complex agent in the multi-agent system. Designed the complete technical solution from scratch and authored the Solution Design document.",
+      "technologies": [
+        { "name": "Strands Agents SDK (AWS)", "description": "Built the complete agent on AWS Strands — a production-grade agent framework. Implemented the full agent lifecycle: system prompt engineering, multi-tool orchestration, streaming responses, conversation state management, and error recovery." },
+        { "name": "Strands Skills (Progressive Disclosure)", "description": "Implemented the AgentSkills plugin for phase-specific instruction loading. Designed 6 skills: intent-analysis, resource-gathering, reference-workflow-analysis, workflow-planning, error-analysis, and user-presentation." },
+        { "name": "Strands Hooks", "description": "Implemented lifecycle hooks for cross-cutting concerns — pre/post tool execution logging, token usage tracking, and error interception without polluting business logic." },
+        { "name": "Agent-as-Tool Pattern (Multi-Agent Composition)", "description": "WCA is exposed as a tool for the Orchestration Agent using Strands' .as_tool() pattern with preserve_context=True, enabling multi-agent orchestration where a parent agent delegates workflow creation to WCA." },
+        { "name": "MCP Clients", "description": "Integrated MCP client connections for Resource MCP (verifying GoAnywhere resources like SFTP servers, databases exist) and Metadata Crawler MCP (analyzing existing workflow structures for reference-based creation)." },
+        { "name": "Amazon Bedrock", "description": "AWS's fully managed service for accessing foundation models. Used as the LLM inference layer providing access to Claude and other models with enterprise-grade security and content safety guardrails." },
+        { "name": "Amazon Bedrock AgentCore", "description": "Deployment runtime for production agents — handling session management, auto-scaling, request routing, and infrastructure management." },
+        { "name": "Redis (Working Memory & State Management)", "description": "Designed complete Redis key schema for session state: in-progress workflow plans (Markdown), individual module JSONs, project IDs after validation, and agent status tracking." },
+        { "name": "PostgreSQL (Persistent Storage)", "description": "Database integration for sessions, messages, agent token usage tracking, and knowledge base storage. Designed with multi-tenancy, soft-delete patterns, and vector embeddings (pgvector) for semantic search." },
+        { "name": "Fortra GoAnywhere REST API", "description": "Full API lifecycle integration: create/update/delete projects, component library access, project folder organization. Handles JWT authentication, pagination, and error response parsing." },
+        { "name": "Workflow JSON Generation", "description": "The agent produces complex, nested workflow JSON structures representing GoAnywhere projects — with modules, tasks, variables, resource bindings, error handling, and control flow." },
+        { "name": "Multi-Phase Agent Architecture", "description": "Designed the complete 7-phase execution flow: Intent Understanding → Resource Gathering → Reference Analysis → Workflow Planning → Module Generation → Assembly & Validation → User Presentation." },
+        { "name": "Solution Design Authorship", "description": "Authored the complete SD document covering functional requirements, non-functional requirements, architecture diagrams, sequence diagrams, and dependency mapping." },
+        { "name": "FastAPI + AG-UI Protocol", "description": "Agent exposed as a FastAPI service with Server-Sent Events (SSE) streaming, compatible with the AG-UI protocol for seamless frontend integration via CopilotKit (React)." },
+        { "name": "Amazon EKS", "description": "Container orchestration platform for deploying the agent as containerized microservices with auto-scaling, rolling deployments, and health monitoring." },
+        { "name": "Amazon CloudWatch", "description": "Observability and monitoring — structured logging, custom metrics, alarms, and dashboards for tracking agent performance, error rates, latency, and token consumption." },
+        { "name": "Context Window Optimization (TOON)", "description": "Implemented token optimization strategies — WCA LLM never sees raw module JSONs (stored in Redis), works only with compact Markdown plans, and uses a custom TOON encoder for internal serialization." }
+      ]
+    }
+  ],
+  "cloudServicesExpertise": {
+    "aws": [
+      { "service": "Amazon S3", "expertise": "Object storage, bucket policies, lifecycle rules, versioning, cross-region replication, presigned URLs, event notifications, storage classes" },
+      { "service": "AWS Lambda", "expertise": "Serverless compute, event-driven functions, cold start optimization, Lambda layers, concurrency management, dead-letter queues" },
+      { "service": "Amazon RDS (PostgreSQL)", "expertise": "Managed relational database, Multi-AZ deployments, read replicas, automated backups, parameter groups, Performance Insights, connection pooling" },
+      { "service": "Amazon EKS", "expertise": "Kubernetes orchestration, cluster management, managed node groups, pod autoscaling (HPA/VPA), Helm charts, service mesh, ingress controllers, RBAC" },
+      { "service": "Amazon Bedrock", "expertise": "Foundation model access, model invocation, custom model imports, guardrails, knowledge bases, agents, prompt management" },
+      { "service": "Amazon Bedrock AgentCore", "expertise": "Agent deployment runtime, session management, auto-scaling, production agent hosting" },
+      { "service": "AWS KMS", "expertise": "Encryption key management, customer-managed keys, key rotation, envelope encryption, cross-account key sharing" },
+      { "service": "AWS Secrets Manager", "expertise": "Secrets lifecycle management, automatic rotation, cross-region replication, fine-grained IAM policies" },
+      { "service": "Amazon CloudWatch", "expertise": "Observability, logs, metrics, alarms, dashboards, Logs Insights queries, custom metrics, anomaly detection" },
+      { "service": "Amazon ElastiCache (Redis)", "expertise": "Managed Redis, cluster mode, replication, failover, data persistence, Pub/Sub messaging, session management" }
+    ],
+    "azure": [
+      { "service": "Azure Blob Storage", "expertise": "Object storage, containers, access tiers (Hot, Cool, Archive), lifecycle management, SAS tokens, immutability policies" },
+      { "service": "Azure Key Vault", "expertise": "Secrets, keys, and certificate management, HSM-backed keys, access policies, managed identities integration" },
+      { "service": "Azure SQL Database / MSSQL", "expertise": "Managed SQL Server, elastic pools, geo-replication, automated tuning, threat detection, long-term backup retention" },
+      { "service": "Azure Kubernetes Service (AKS)", "expertise": "Managed Kubernetes, cluster autoscaler, Azure CNI networking, Azure AD Pod Identity, KEDA scaling, GitOps with Flux" }
+    ]
+  },
+  "databaseExpertise": [
+    { "technology": "PostgreSQL", "expertise": "Advanced queries, indexing strategies, table partitioning, pgvector for vector embeddings, JSON/JSONB support, full-text search, connection pooling" },
+    { "technology": "Microsoft SQL Server (MSSQL)", "expertise": "Stored procedures, query optimization, execution plan analysis, Transparent Data Encryption (TDE), Always On Availability Groups" },
+    { "technology": "MongoDB", "expertise": "Document database, schema design patterns, aggregation pipelines, indexing (compound, text, geospatial), replica sets, sharding strategies" },
+    { "technology": "Redis", "expertise": "In-memory data store, caching patterns (cache-aside, write-through), Pub/Sub messaging, Lua scripting, Redis Streams, cluster mode, persistence (RDB/AOF)" }
+  ],
+  "devOpsExpertise": [
+    { "technology": "Argo CD", "expertise": "GitOps continuous delivery for Kubernetes, declarative application definitions, automated sync policies, multi-cluster deployment, rollback management, App-of-Apps pattern" },
+    { "technology": "Docker", "expertise": "Containerization, multi-stage builds, image layer optimization, security scanning, Docker Compose for local development" },
+    { "technology": "Kubernetes", "expertise": "Container orchestration, deployments, services, ConfigMaps, Secrets, persistent volumes, network policies, resource quotas" },
+    { "technology": "Terraform", "expertise": "Infrastructure as Code (IaC), modules, state management, workspaces, provider configuration, drift detection" }
+  ],
+  "cloudArchitectureKnowledge": [
+    "Designing highly available, fault-tolerant architectures (multi-AZ, multi-region)",
+    "Microservices architecture with service discovery and API gateway patterns",
+    "Event-driven architecture with message queues and streams",
+    "Security architecture — defense in depth, zero trust, encryption at rest and in transit",
+    "Cost optimization strategies — right-sizing, reserved instances, spot instances, auto-scaling policies",
+    "Disaster recovery patterns — RPO/RTO planning, backup strategies, failover automation"
+  ],
+  "consolidatedTechnologyMastery": {
+    "AI & Agent Frameworks": "Strands Agents SDK, Pydantic AI, Framework-less Agent (from scratch), RAG, MCP (Model Context Protocol), LLM APIs, Skills/Progressive Disclosure, Agent-as-Tool Pattern, Amazon Bedrock, Bedrock AgentCore",
+    "Cloud — AWS": "S3, Lambda, RDS, EKS, Bedrock, AgentCore, KMS, Secrets Manager, CloudWatch, ElastiCache, VPC, ALB, Route53, EC2, ECS, ECR, Cost Explorer",
+    "Cloud — Azure": "Blob Storage, Key Vault, AKS, SQL Database, VMs, Functions, VNet, Application Gateway, Cost Management, Azure AD",
+    "SCM & DevOps": "GitHub (API + Actions), GitLab (API + CI), Azure DevOps (Repos + Pipelines), Bitbucket (API + Pipelines), Argo CD, Docker, Kubernetes, CI/CD Automation",
+    "Infrastructure as Code": "Terraform (Code Generation + Modularization + Deployment + Registry Integration), Cost Estimation & Threshold Automation",
+    "Workflow & Orchestration": "Temporal (Durable Workflows), Apache Kafka (Event Streaming), Multi-phase Agent Orchestration",
+    "Databases": "PostgreSQL, pgvector, MSSQL, MongoDB, Redis, Database Design (ER Modeling, Multi-tenancy, Indexing)",
+    "Web & APIs": "FastAPI, REST API Design (80+ APIs), Microsoft Graph API, OpenAPI Specification, SSE Streaming, AG-UI Protocol",
+    "Automation & Scraping": "Playwright (Browser Automation), UiPath (RPA Coordination), Web Scraping Architecture, Document Extraction",
+    "Search & Retrieval": "Google Search API, DuckDuckGo API, Brave Search API, Bing Search API, Multi-Engine Search Architecture, RAG Pipeline",
+    "Microsoft Ecosystem": "Microsoft Graph API, Teams SDK, Outlook SDK, Teams Webhooks, Unified Communication Platform",
+    "Security & Encryption": "AWS KMS, Azure Key Vault, AWS Secrets Manager, JWT Authentication, Encryption at Rest/Transit",
+    "Architecture & Patterns": "Factory Method, Service Kit, Strategy, Repository, Builder, DSA-based Architecture, Multi-Agent Systems, TOON Optimization, Microservices, Event-Driven Architecture, GitOps"
+  }
+}

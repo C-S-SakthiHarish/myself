@@ -1,0 +1,70 @@
+/* CONTACT - Professional charcoal with Avengers blue/gold accents */
+.contact {
+  background: #111827;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--cap-blue), var(--avengers-gold), transparent); }
+
+.avengers-bg { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.avengers-particle { position: absolute; width: 2px; height: 2px; border-radius: 50%; opacity: 0; animation: subtleFloat 7s linear infinite; box-shadow: 0 0 4px currentColor; }
+.avengers-orb { position: absolute; border-radius: 50%; filter: blur(80px); }
+.avengers-orb.orb-1 { width: 220px; height: 220px; background: rgba(37, 99, 235, 0.05); top: 20%; right: -60px; }
+.avengers-orb.orb-2 { width: 180px; height: 180px; background: rgba(234, 179, 8, 0.04); bottom: 20%; left: -50px; }
+
+.contact .section-tag { background: rgba(37, 99, 235, 0.1); border: 1px solid rgba(37, 99, 235, 0.25); color: var(--cap-blue); }
+.contact .marvel-line { background: linear-gradient(90deg, var(--cap-blue), var(--avengers-gold)); }
+
+.contact-grid { display: grid; grid-template-columns: 1fr 1.3fr; gap: 50px; align-items: start; }
+.contact-info { display: flex; flex-direction: column; gap: 20px; }
+.contact-item { display: flex; align-items: center; gap: 14px; }
+
+.contact-icon {
+  width: 44px; height: 44px; display: flex; align-items: center; justify-content: center;
+  background: rgba(37, 99, 235, 0.1); border-radius: 10px;
+  font-size: 1rem; color: var(--cap-blue); flex-shrink: 0;
+  border: 1px solid rgba(37, 99, 235, 0.2);
+}
+
+.contact-item h4 { font-size: 0.75rem; color: var(--text-muted); font-weight: 500; margin-bottom: 2px; text-transform: uppercase; letter-spacing: 0.3px; }
+.contact-item a, .contact-item p { font-size: 0.92rem; color: var(--text); font-weight: 500; }
+.contact-item a:hover { color: var(--cap-blue); }
+
+.contact-socials { margin-top: 10px; }
+.contact-socials h4 { font-size: 0.88rem; color: var(--text-secondary); margin-bottom: 10px; font-weight: 600; }
+.social-links { display: flex; gap: 8px; }
+
+.social-links a {
+  width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;
+  background: #1f2937; border: 1px solid rgba(37, 99, 235, 0.2);
+  border-radius: 8px; color: var(--text-muted); font-size: 1rem; transition: all 0.3s ease;
+}
+.social-links a:hover { background: var(--cap-blue); color: #fff; border-color: var(--cap-blue); transform: translateY(-2px); }
+
+.contact-form {
+  background: #1f2937;
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  border-radius: 16px; padding: 36px;
+  box-shadow: var(--shadow-card);
+  position: relative; overflow: hidden;
+}
+
+.contact-form::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--cap-blue), var(--avengers-gold)); }
+
+.form-group { margin-bottom: 16px; }
+
+.form-group input, .form-group select, .form-group textarea {
+  width: 100%; padding: 13px 16px;
+  background: #111827; border: 1px solid var(--border);
+  border-radius: var(--radius-sm); color: var(--text);
+  font-size: 0.9rem; font-family: 'Inter', sans-serif;
+  transition: all 0.3s ease; outline: none;
+}
+.form-group input::placeholder, .form-group textarea::placeholder { color: var(--text-muted); }
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--cap-blue); box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1); }
+.form-group select { appearance: none; cursor: pointer; color: var(--text-secondary); }
+.form-group textarea { resize: vertical; min-height: 110px; }
+.form-btn { width: 100%; justify-content: center; padding: 14px; }
+
+@media (max-width: 768px) { .contact-grid { grid-template-columns: 1fr; gap: 32px; } .contact-form { padding: 24px; } }

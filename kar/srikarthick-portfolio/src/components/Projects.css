@@ -1,0 +1,92 @@
+/* PROJECTS - Professional navy with Captain America blue accents */
+.projects {
+  background: #111827;
+  position: relative;
+  overflow: hidden;
+}
+
+.projects::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--cap-blue), transparent); }
+
+.projects-bg { position: absolute; inset: 0; pointer-events: none; }
+.mission-grid-lines { display: none; }
+.projects-orb { position: absolute; border-radius: 50%; filter: blur(80px); }
+.projects-orb.orb-left { width: 220px; height: 220px; background: rgba(37, 99, 235, 0.05); top: 20%; left: -60px; }
+.projects-orb.orb-right { width: 200px; height: 200px; background: rgba(220, 38, 38, 0.04); bottom: 20%; right: -50px; }
+
+.projects .section-tag { background: rgba(37, 99, 235, 0.1); border: 1px solid rgba(37, 99, 235, 0.25); color: var(--cap-blue); }
+.projects .marvel-line { background: linear-gradient(90deg, var(--cap-blue), var(--primary)); }
+
+.missions-timeline { position: relative; padding: 40px 0; }
+
+.timeline-line {
+  position: absolute; top: 0; bottom: 0; left: 50%; width: 2px;
+  background: linear-gradient(180deg, transparent, var(--cap-blue) 20%, var(--primary) 80%, transparent);
+  transform-origin: top; border-radius: 2px;
+}
+
+.mission-item { position: relative; display: flex; align-items: center; margin-bottom: 50px; perspective: 1000px; }
+.mission-item:last-child { margin-bottom: 0; }
+.mission-item.left { flex-direction: row; padding-right: calc(50% + 36px); }
+.mission-item.right { flex-direction: row-reverse; padding-left: calc(50% + 36px); }
+
+.timeline-node {
+  position: absolute; left: 50%; transform: translateX(-50%);
+  width: 40px; height: 40px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  z-index: 5; border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.timeline-node.stone-reality { background: linear-gradient(135deg, #dc2626, #991b1b); }
+.timeline-node.stone-mind { background: linear-gradient(135deg, #eab308, #a16207); }
+.timeline-node.stone-time { background: linear-gradient(135deg, #10b981, #047857); }
+.timeline-node.stone-space { background: linear-gradient(135deg, #2563eb, #1d4ed8); }
+
+.node-icon { color: #fff; font-size: 0.9rem; }
+.node-icon.spinning { animation: spin 2s linear infinite; }
+@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+.mission-card {
+  width: 100%;
+  background: #1f2937;
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  border-radius: 16px; padding: 28px;
+  position: relative; overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: var(--shadow-card);
+}
+
+.mission-card:hover { transform: translateY(-4px); border-color: rgba(37, 99, 235, 0.4); box-shadow: var(--shadow-card-hover); }
+.mission-card::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at top left, var(--card-color, #2563eb)06, transparent 60%); pointer-events: none; }
+.mission-card::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--card-color, #2563eb)30, transparent); }
+
+.card-glow-bar { position: absolute; top: 0; left: 0; right: 0; height: 2px; border-radius: 2px; }
+
+.mission-badge {
+  display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px;
+  border-radius: var(--radius-full); border: 1px solid;
+  font-size: 0.72rem; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase;
+  margin-bottom: 14px; font-family: 'Space Grotesk', sans-serif;
+}
+.mission-badge-icon { font-size: 0.65rem; }
+.mission-title { font-size: 1.1rem; font-weight: 700; color: #fff; margin-bottom: 10px; line-height: 1.4; }
+.mission-description { font-size: 0.85rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 16px; }
+
+.mission-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+.mission-tag { padding: 5px 12px; border: 1px solid; border-radius: var(--radius-full); font-size: 0.7rem; font-weight: 600; background: rgba(17, 24, 39, 0.6); transition: all 0.3s ease; }
+
+.mission-status { display: flex; align-items: center; gap: 8px; padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, 0.06); }
+.mission-status-dot { width: 8px; height: 8px; border-radius: 50%; }
+.mission-status-text { font-size: 0.75rem; font-weight: 700; color: var(--success); text-transform: uppercase; letter-spacing: 0.5px; }
+.mission-item.active .mission-status-text { color: var(--cap-blue); }
+
+@media (max-width: 968px) {
+  .timeline-line { left: 20px; }
+  .timeline-node { left: 20px; width: 32px; height: 32px; }
+  .mission-item.left, .mission-item.right { flex-direction: row; padding-right: 0; padding-left: 56px; }
+}
+@media (max-width: 600px) {
+  .timeline-line { left: 14px; }
+  .timeline-node { left: 14px; width: 28px; height: 28px; }
+  .mission-item.left, .mission-item.right { padding-left: 44px; }
+  .mission-card { padding: 20px 16px; }
+}

@@ -1,0 +1,83 @@
+/* ABOUT - Professional slate with Thor blue accents */
+.about {
+  background: #1e293b;
+  position: relative;
+  overflow: hidden;
+}
+
+.about::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--thor-blue), transparent); }
+
+.about-bg { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.about-particle { position: absolute; width: 2px; height: 2px; background: var(--thor-blue); border-radius: 50%; opacity: 0; animation: subtleFloat 6s linear infinite; box-shadow: 0 0 4px var(--thor-blue); }
+@keyframes subtleFloat { 0% { opacity: 0; transform: translateY(0); } 30% { opacity: 0.4; } 60% { opacity: 0.5; transform: translateY(-30px); } 100% { opacity: 0; transform: translateY(-60px); } }
+
+.about-orb { position: absolute; border-radius: 50%; filter: blur(80px); }
+.about-orb.orb-1 { width: 250px; height: 250px; background: rgba(59, 130, 246, 0.06); top: 10%; right: -60px; }
+.about-orb.orb-2 { width: 200px; height: 200px; background: rgba(245, 158, 11, 0.04); bottom: 15%; left: -50px; }
+.lightning-bolt { position: absolute; top: 0; width: 1px; height: 100%; background: linear-gradient(180deg, transparent, rgba(59, 130, 246, 0.15), transparent); }
+
+.about .section-tag { background: rgba(59, 130, 246, 0.1); border: 1px solid rgba(59, 130, 246, 0.25); color: var(--thor-blue); }
+.about .marvel-line { background: linear-gradient(90deg, var(--thor-blue), var(--accent)); }
+
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+.about-photo { position: relative; }
+
+.about-photo img {
+  width: 100%; height: 480px; object-fit: cover; border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(59, 130, 246, 0.15);
+  transition: transform 0.4s ease;
+}
+.about-photo:hover img { transform: scale(1.02); }
+
+.about-photo-decoration { position: absolute; top: 12px; left: 12px; right: -12px; bottom: -12px; border: 2px solid rgba(59, 130, 246, 0.15); border-radius: 16px; z-index: -1; }
+
+.experience-badge {
+  position: absolute; bottom: -16px; right: 20px;
+  background: linear-gradient(135deg, var(--thor-blue), #1d4ed8);
+  color: #fff; padding: 16px 22px; border-radius: 12px; text-align: center;
+  box-shadow: 0 8px 24px rgba(59, 130, 246, 0.3);
+}
+.experience-badge .number { display: block; font-size: 1.8rem; font-weight: 900; font-family: 'Space Grotesk', sans-serif; }
+.experience-badge .label { font-size: 0.7rem; opacity: 0.9; text-transform: uppercase; letter-spacing: 1px; }
+
+.about-content h2 { font-size: 2.1rem; margin-bottom: 20px; color: #fff; }
+.about-intro { font-size: 1rem; color: var(--text-secondary); margin-bottom: 14px; line-height: 1.85; }
+.about-intro strong { color: var(--thor-blue); font-weight: 700; }
+.about-detail { font-size: 0.92rem; color: var(--text-muted); margin-bottom: 28px; line-height: 1.8; }
+.about-tools h3 { font-size: 1rem; color: var(--text); margin-bottom: 12px; font-weight: 700; }
+
+.tools-grid { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+
+.tool-badge {
+  padding: 7px 14px;
+  background: rgba(59, 130, 246, 0.08);
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  border-radius: var(--radius-full);
+  font-size: 0.8rem; color: var(--text-secondary); font-weight: 500;
+  transition: all 0.3s ease;
+}
+.tool-badge:hover { border-color: var(--thor-blue); color: var(--thor-blue); transform: translateY(-2px); }
+
+.about-skills h3 { font-size: 1rem; color: var(--text); margin-bottom: 14px; font-weight: 700; }
+.skills-list { display: flex; flex-direction: column; gap: 8px; }
+
+.skill-item {
+  display: flex; align-items: center; gap: 12px; padding: 12px 16px;
+  background: #2d3a4f;
+  border: 1px solid rgba(59, 130, 246, 0.12);
+  border-radius: var(--radius-sm);
+  transition: all 0.3s ease;
+}
+.skill-item:hover { border-color: var(--thor-blue); transform: translateX(6px); box-shadow: -3px 0 0 var(--thor-blue); }
+
+.skill-icon {
+  font-size: 1rem; color: var(--thor-blue); width: 34px; height: 34px;
+  display: flex; align-items: center; justify-content: center;
+  background: rgba(59, 130, 246, 0.1); border-radius: 8px; flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+.skill-item:hover .skill-icon { background: var(--thor-blue); color: #fff; }
+.skill-name { font-weight: 500; font-size: 0.88rem; color: var(--text-secondary); }
+
+@media (max-width: 768px) { .about-grid { grid-template-columns: 1fr; gap: 36px; } .about-photo img { height: 320px; } }
