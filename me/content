@@ -44,6 +44,46 @@
     { "company": "Avasoft", "role": "AI & ML Engineer", "duration": { "from": "18/06/2024", "to": "22/01/2026" }, "type": "Full-time", "description": "Converted from intern to full-time employee. Continued working on AI & ML projects." },
     { "company": "zeb", "role": "AI & ML Engineer", "duration": { "from": "22/01/2026", "to": "Present" }, "type": "Full-time", "description": "Transferred internally by Avasoft to its parent company, zeb, and continue to work at the same location." }
   ],
+  "certifications": [
+    {
+      "title": "AWS Partner: Forward Deployed Engineer (FDE) - Validated",
+      "issuer": "Amazon Web Services Training and Certification",
+      "dateIssued": "30/10/2026",
+      "expiryDate": "30/10/2027",
+      "level": "Intermediate",
+      "description": "Completed at least one AWS Partner Forward Deployed Engineer skill validation pathway covering agentic AI through hands-on labs and assessments. Available pathways are Ground, Orchestrate, and Prove.",
+      "earningCriteria": "Complete at least one skill validation pathway. This credential is available only to members of the AWS Partner Network.",
+      "skills": ["Agentic AI", "Amazon Web Services (AWS)", "Collaboration", "Forward Deployed Engineering"]
+    },
+    {
+      "title": "Academy Accreditation - Generative AI Fundamentals",
+      "issuer": "Databricks Academy",
+      "dateIssued": "29/10/2025",
+      "expiryDate": "Does not expire",
+      "description": "Earned the Databricks Accredited Generative AI Fundamentals accreditation by passing the fundamentals assessment with a score of 70% or higher.",
+      "earningCriteria": "Successful completion of Generative AI Fundamentals.",
+      "skills": ["Generative Artificial Intelligence (AI)"]
+    },
+    {
+      "title": "Databricks Certified Machine Learning Professional",
+      "issuer": "Databricks Academy",
+      "dateIssued": "30/10/2025",
+      "expiryDate": "07/01/2028",
+      "description": "Validated advanced machine learning skills using Databricks, including experiment tracking, model lifecycle management, deployment pipelines, and monitoring for data drift.",
+      "earningCriteria": "Pass the Databricks Certified Professional Machine Learning certification exam.",
+      "skills": ["Lakehouse", "Production", "Deployment", "Testing", "Security", "Machine Learning", "Data Science", "Apache Spark", "Hyperopt"]
+    },
+    {
+      "title": "AWS Certified Generative AI Developer - Professional",
+      "issuer": "Amazon Web Services Training and Certification",
+      "dateIssued": "27/10/2026",
+      "expiryDate": "27/10/2029",
+      "level": "Advanced",
+      "description": "Validated the ability to build and deploy production generative AI solutions on AWS, integrate foundation models into applications and business workflows, implement agentic AI, apply prompt engineering, and optimize cost and performance while following security, governance, and Responsible AI practices.",
+      "earningCriteria": "Successfully pass the AWS Certified Generative AI Developer - Professional exam.",
+      "skills": ["AI","AI Agents","AI Ethics","AWS","AWS Certification","AWS Cloud","Amazon Web Services","Amazon Web Services (AWS)","Artificial General Intelligence","Artificial Intelligence (AI)","Artificial Intelligence Applications","Cloud Architecture","Cloud Certification","Cloud Data","Cloud Infrastructure","Cloud Migration","Cloud Services","Configuration Management","Cost Management","Cost Optimized Compute Design","Cost Reduction","Engineering","Foundation Models","Generative AI","Governance","Machine Learning (ML)","Security"]
+    }
+  ],
   "achievements": [
     { "title": "AI Summit Presentation", "description": "Presented the Application named 'Shitlist' at Avasoft's AI Summit event along with the team during the internship period.", "period": "Internship (Dec 2023 - Jun 2024)" },
     { "title": "Intern to Full-Time Conversion", "description": "Converted from intern to full-time AI & ML Engineer at Avasoft based on performance.", "date": "18/06/2024" },
