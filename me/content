@@ -19,6 +19,11 @@
       "pincode": "629001"
     }
   },
+  "family": {
+    "mother": { "name": "S P Siva Kumari", "occupation": "House wife" },
+    "father": { "name": "P Chandran", "occupation": "Not working", "reason": "Medical condition" },
+    "brother": { "education": "Engineering in Computer Science (Completed)", "currentStatus": "Freelancing in Digital Marketing" }
+  },
   "contactDetails": {
     "phone": "9487769400",
     "email": "01sakthiharish@gmail.com",
@@ -29,33 +34,29 @@
     { "level": "12th (HSC)", "school": "SLB Government Higher Secondary School", "location": "Nagercoil, Kanyakumari", "score": "63.33%", "year": "2018-2019" },
     { "level": "B.E. Mechanical Engineering", "institution": "Amrita College of Institution and Technology", "location": "Erachakulum, Kanyakumari", "score": "CGPA 8.17", "year": "2019-2023" }
   ],
-  "workExperience": [
-    { "company": "Avasoft", "role": "AI & ML Engineer (Intern)", "duration": { "from": "18/12/2023", "to": "18/06/2024" }, "type": "Internship", "description": "Shortlisted for AI & ML Engineer role. Worked on the Shortlist Application (AI project). Presented the application at the company's AI Summit event along with the team." },
-    { "company": "Avasoft", "role": "AI & ML Engineer", "duration": { "from": "18/06/2024", "to": "22/01/2026" }, "type": "Full-time", "description": "Converted from intern to full-time employee. Continued working on AI & ML projects." },
-    { "company": "zeb", "role": "AI & ML Engineer", "duration": { "from": "22/01/2026", "to": "Present" }, "type": "Full-time", "description": "Transferred to zeb (parent company of Avasoft). Currently working here." }
-  ],
   "academicProjects": [
     { "title": "Ball Milling Prototype Model", "year": "3rd Year (Mini Project)", "description": "Built a ball milling prototype model. Ball milling is a grinding technique that uses a rotating cylindrical chamber filled with steel or ceramic balls to crush, grind, and mix materials into fine powders or nanoparticles." },
     { "title": "Composite Material for Bone Fracture Plate Fitting", "year": "Final Year (Main Project)", "description": "Developed a composite material designed for plate fitting in fractured bone scenarios. The project focused on creating a biocompatible composite that can serve as an alternative to traditional metallic bone plates, offering better compatibility with human bone tissue, reduced stress shielding, and improved healing outcomes for fracture patients." }
   ],
-  "achievements": [
-    { "title": "AI Summit Presentation", "description": "Presented the Shortlist Application at Avasoft's AI Summit event along with the team during the internship period.", "period": "Internship (Dec 2023 - Jun 2024)" },
-    { "title": "Intern to Full-Time Conversion", "description": "Converted from intern to full-time AI & ML Engineer at Avasoft based on performance.", "date": "18/06/2024" },
-    { "title": "Transfer to Parent Company (zeb)", "description": "Transferred from Avasoft to zeb (parent company) as AI & ML Engineer, recognizing contribution and growth.", "date": "22/01/2026" }
-  ],
   "preEmploymentLearning": { "course": "Python", "source": "YouTube (Self-taught)", "period": "After college completion, before joining Avasoft" },
-  "family": {
-    "mother": { "name": "S P Siva Kumari", "occupation": "House wife" },
-    "father": { "name": "P Chandran", "occupation": "Not working", "reason": "Medical condition" },
-    "brother": { "education": "Engineering in Computer Science (Completed)", "currentStatus": "Internship in Digital Marketing" }
-  },
+  "workExperience": [
+    { "company": "Avasoft", "role": "AI & ML Engineer (Intern)", "duration": { "from": "18/12/2023", "to": "18/06/2024" }, "type": "Internship", "description": "Shortlisted for AI & ML Engineer role. Worked on the Shortlist Application (AI project). Presented the application at the company's AI Summit event along with the team." },
+    { "company": "Avasoft", "role": "AI & ML Engineer", "duration": { "from": "18/06/2024", "to": "22/01/2026" }, "type": "Full-time", "description": "Converted from intern to full-time employee. Continued working on AI & ML projects." },
+    { "company": "zeb", "role": "AI & ML Engineer", "duration": { "from": "22/01/2026", "to": "Present" }, "type": "Full-time", "description": "Transferred internally by Avasoft to its parent company, zeb, and continue to work at the same location." }
+  ],
+  "achievements": [
+    { "title": "AI Summit Presentation", "description": "Presented the Application named 'Shitlist' at Avasoft's AI Summit event along with the team during the internship period.", "period": "Internship (Dec 2023 - Jun 2024)" },
+    { "title": "Intern to Full-Time Conversion", "description": "Converted from intern to full-time AI & ML Engineer at Avasoft based on performance.", "date": "18/06/2024" },
+    { "title": "Transfer to Parent Company (zeb)", "description": "Transferred from Avasoft to zeb (parent company) as Applied Research Engineer, recognizing contribution and growth.", "date": "22/01/2026" }
+  ],
+  
   "professionalProjects": [
     {
-      "name": "Shortlist",
+      "name": "Shitlist",
       "businessContext": "An AI-architected unified communication and productivity platform that consolidates Microsoft Teams and Microsoft Outlook functionalities into a single intelligent application — with AI-powered message prioritization, smart work-item management, and contextual workflow automation.",
       "contribution": "Full-stack ownership across the entire application.",
       "technologies": [
-        { "name": "Microsoft Graph API", "description": "Unified REST API gateway for accessing data across Microsoft 365 services. Integrated deeply to pull emails, calendar events, contacts, presence status, chat messages, channel data, and files — enabling a seamless unified experience across Teams and Outlook within one application." },
+        { "name": "Microsoft Graph APIs", "description": "Unified REST API gateway for accessing data across Microsoft 365 services. Integrated deeply to pull emails, calendar events, contacts, presence status, chat messages, channel data, and files — enabling a seamless unified experience across Teams and Outlook within one application." },
         { "name": "Microsoft Teams SDK & Functionalities", "description": "Replicated the complete Microsoft Teams experience including real-time messaging, channel management, meeting scheduling, presence indicators, notification handling, file sharing within channels, and team membership management." },
         { "name": "Microsoft Outlook SDK & Functionalities", "description": "Integrated the full Outlook experience — email composition and threading, calendar management, contact synchronization, folder organization, rules and filters, attachment handling, and rich-text email rendering." },
         { "name": "AI-Powered Prioritization Engine", "description": "Designed an intelligent prioritization system that leverages AI to rank and surface the most important messages, emails, and work items based on user behavior patterns, sender importance, content urgency, and contextual relevance." },
@@ -141,7 +142,6 @@
     },
     {
       "name": "Fortra (GoAnywhere)",
-      "status": "Current Project",
       "businessContext": "Enterprise Managed File Transfer (MFT) platform used by organizations worldwide for secure, automated file transfer workflows. Building the 'Create with AI' feature — an AI agent that converts natural language instructions into fully validated GoAnywhere workflow projects via the Fortra REST API.",
       "contribution": "Technical owner and sole developer of the Workflow Creation Agent (WCA) — the primary and most complex agent in the multi-agent system. Designed the complete technical solution from scratch and authored the Solution Design document.",
       "technologies": [
@@ -165,7 +165,7 @@
       ]
     }
   ],
-  "cloudServicesExpertise": {
+  "cloudServicesExpertise which I have experience": {
     "aws": [
       { "service": "Amazon S3", "expertise": "Object storage, bucket policies, lifecycle rules, versioning, cross-region replication, presigned URLs, event notifications, storage classes" },
       { "service": "AWS Lambda", "expertise": "Serverless compute, event-driven functions, cold start optimization, Lambda layers, concurrency management, dead-letter queues" },
