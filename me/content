@@ -40,7 +40,7 @@
   ],
   "preEmploymentLearning": { "course": "Python", "source": "YouTube (Self-taught)", "period": "After college completion, before joining Avasoft" },
   "workExperience": [
-    { "company": "Avasoft", "role": "AI & ML Engineer (Intern)", "duration": { "from": "18/12/2023", "to": "18/06/2024" }, "type": "Internship", "description": "Shortlisted for AI & ML Engineer role. Worked on the Shortlist Application (AI project). Presented the application at the company's AI Summit event along with the team." },
+    { "company": "Avasoft", "role": "AI & ML Engineer (Intern)", "duration": { "from": "18/12/2023", "to": "18/06/2024" }, "type": "Internship", "description": "Shortlisted for AI & ML Engineer role. Worked on the 'Shitlist' Application (AI project). Presented the application at the company's AI Summit event along with the team." },
     { "company": "Avasoft", "role": "AI & ML Engineer", "duration": { "from": "18/06/2024", "to": "22/01/2026" }, "type": "Full-time", "description": "Converted from intern to full-time employee. Continued working on AI & ML projects." },
     { "company": "zeb", "role": "AI & ML Engineer", "duration": { "from": "22/01/2026", "to": "Present" }, "type": "Full-time", "description": "Transferred internally by Avasoft to its parent company, zeb, and continue to work at the same location." }
   ],
